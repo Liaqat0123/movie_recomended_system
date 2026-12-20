@@ -385,6 +385,7 @@ else:
 # =====================================================================
 st.markdown(
     f"""<div class="foot">{APP_NAME} · Content-based recommendations using TF-IDF &amp; cosine similarity<br>
-This product uses the TMDB API but is not endorsed or certified by TMDB.</div>""",
+This product uses the TMDB API but is not endorsed or certified by TMDB.<br>
+© 2026 Muhammad Liaqat. All rights reserved.</div>""",
     unsafe_allow_html=True,
 )
